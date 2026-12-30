@@ -25,8 +25,8 @@ An eyewear e-commerce platform with AI-powered virtual try-on, face shape detect
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/laiba-maqsood/tryNstyle.git
-cd tryNstyle
+git clone https://github.com/laiba-maqsood/FYP-TryNStyle.git
+cd FYP-TryNStyle
 ```
 
 ### 2. Set up environment variables
@@ -81,13 +81,10 @@ npm run dev
 | Frontend | http://localhost:3000 |
 | Backend API | http://localhost:4000 |
 | AI Service | http://localhost:8000 |
-| Admin Panel | http://localhost:3000/login |
+| Admin Panel | http://localhost:3000/admin/login |
 
-## Admin Credentials
-```
-Email:    admin@example.com
-Password: admin123
-```
+## Admin Account
+The admin seed command in step 5 creates a default admin account. Its login details are in `e-store-back-end/src/core/db/seed/admin.seed.ts`. Change the password there before you put the site online.
 
 ## AI Endpoints
 | Endpoint | Description |
